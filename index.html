@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/logo.png" type="image/png">
+    <title>Job Board</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <head>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="scroll-pt-20 overflow-x-auto">
+  
+    <!-- Navbar -->
+    <nav id="navbar" class="text-black fixed w-full p-3 z-999 bg-white">
+        <div class="container mx-auto flex justify-between items-center p-4 pt-5 max-w-[1202px]">
+            <!-- Logo -->
+             <div class="flex items-center space-x-2">
+                <img src="/img/logo.png" alt="" class="h-10 w-10 md:h-12 md:w-12">
+                <a href="#" class="text-lg md:text-xl font-bold">Job Board</a>
+             </div>
+             
+
+             <!-- Menu -->
+              <div class="space-x-6">
+                <a href="#home" class="border-b-2 border-transparent hover:border-black transition-all duration-500">Home</a>
+                <a href="#training" class="border-b-2 border-transparent hover:border-black transition-all duration-500">Training</a>
+                <a href="contact_form.html" class="border-b-2 border-transparent hover:border-black transition-all duration-500">Contact</a>
+              </div>
+        </div>
+    </nav>
+
+    <!-- Home -->
+     <section id="home" class="px-4 md:px-0">
+            <div class="container mx-auto pt-32 md:pt-40 max-w-[1202px]">
+                <div class="flex flex-col md:flex-row items-center justify-center md:justify-between">
+                    <!-- content -->
+                    <div class=" w-full md:w-1/2 space-y-5 text-center md:text-left">
+                        <h1 class="font-bold text-3xl sm:text-4xl md:text-5xl">Find Your Dream Job <br>with Job Board</h1>
+
+                        <p class="text-sm sm:text-base md:text-lg md:max-w-xl mx-auto md:mx-0">
+                            Explore top opportunities and grow your career with us. Register now and apply to jobs easily.
+                        </p>
+
+                        <!-- btn -->
+                <a href="form_validation.html" class="w-full md:w-auto flex justify-center md:justify-start">
+                <button class="btn-grad w-full md:w-auto px-6 py-3 text-sm sm:text-base md:text-lg">
+                    Get Started
+                </button>
+                </a>
+
+
+                    </div>
+
+                    <!-- img -->
+                     <div class="w-full md:w-1/2 flex justify-center items-center mt-6 md:mt-0">
+                        <img src="img/logo.png" alt="">
+                     </div>
+                </div>
+            </div>
+    </section>
+     
+    <!-- header -->
+     <header class="px-4 md:px-0">
+        <div class="ccontainer mx-auto pt-20 md:pt-25 max-w-[1202px]">
+            <div class="flex flex-row">
+                <!-- Open Positions -->
+                 <div class="flex flex-col md:flex-row mb-10 items-center md:items-start justify-between">
+                    
+                    <h1 class="font-bold text-3xl md:text-5xl text-center md:text-left mb-4 md:mb-0">Open Positions</h1>
+
+                 </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-10">
+                <div class="bg-gray-50 shadow-2xl rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-2">Software Developer</h3>
+                    <p class="text-gray-600 mb-4">Join our team to build scalable software applications.</p>
+                    <button class="w-full py-2 rounded-xl btn-grad2 text-white btn-view-details">View Details</button>
+                </div>
+                <div class="bg-gray-50 shadow-2xl rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-2">UI/UX Designer</h3>
+                    <p class="text-gray-600 mb-4">Design user-friendly and modern interfaces. <br> <br> </p>
+                    <button class="w-full py-2 rounded-xl btn-grad2 text-white btn-view-details">View Details</button>
+                </div>
+                <div class="bg-gray-50 shadow-2xl rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-2">Project Manager</h3>
+                    <p class="text-gray-600 mb-4">Lead projects and coordinate with multiple teams.</p>
+                    <button class="w-full py-2 rounded-xl btn-grad2 text-white btn-view-details">View Details</button>
+                </div>
+            </div>
+        </div>
+     </header>
+
+     <section id="training">
+        <div class="container mx-auto pt-20 md:pt-40 max-w-[1202px] px-4 md:px-0">
+            <div class="flex flex-col md:flex-row ">
+                 <div class="w-full flex justify-between items-center">
+                    <h1 class="ont-bold text-3xl md:text-5xl">Training & Certifications</h1>
+                    <p class="max-w-xl border-b-2 border-transparent hover:border-black transition-all duration-300"></p>
+                 </div>
+            </div>
+
+            <div class="sm:grid-col-2 md:grid grid-cols-3 gap-1.5 pt-25 mx-20">
+            
+                
+                <a href="https://www.udemy.com/course/php-bootcamp-the-complete-programming-course-with-mysql/?srsltid=AfmBOorp5y15a1yfO4xdMdQgp2RAIbV18m0odgq3JCmzJVOi8BYhIZuf&utm_source=chatgpt.com&couponCode=PMNVD2525" target="_blank" class="block">
+                    <div class="bg-gray-50 shadow-xl p-6 h-full hover:shadow-2xl btn-3  duration-300">
+                        <p class="text-6xl text-center mb-5"><i class='bx bx-data'></i></p>
+                        <h3 class="text-xl font-semibold text-center">PHP & MySQL Bootcamp</h3>
+                        <p class="text-gray-600 pt-15 text-center hover:text-black">32-hour course covering the fundamentals of PHP and MySQL for building dynamic websites.</p>
+                    </div>
+                </a>
+                
+                <a href="https://react.dev/learn" target="_blank" class="block">
+                    <div class="bg-gray-50 shadow-xl p-6 h-full hover:shadow-2xl btn-3 duration-300">
+                        <p class="text-6xl text-center mb-5"><i class='bx bxl-react'></i></p>
+                        <h3 class="text-xl font-semibold text-center">React.js Frontend Development</h3>
+                        <p class="text-gray-600 pt-15 text-center hover:text-black">Workshop on building modern web applications using React.js and component-based architecture.</p>
+                    </div>
+                </a>
+                
+                <a href="https://nodejs.dev/en/learn/" target="_blank" class="block">
+                    <div class="bg-gray-50 shadow-xl p-6 h-full hover:shadow-2xl btn-3 duration-300">
+                        <p class="text-6xl text-center mb-5"><i class='bx bx-server'></i></p>
+                        <h3 class="text-xl font-semibold text-center">Node.js & Express Backend Development</h3>
+                        <p class="text-gray-600 pt-15 text-center hover:text-black">Learn to build APIs and backend systems using Node.js and Express framework.</p>
+                    </div>
+                </a>
+                
+                <a href="https://www.scrum.org/" target="_blank" class="block">
+                    <div class="bg-gray-50 shadow-xl p-6 h-full hover:shadow-2xl btn-3 duration-300">
+                        <p class="text-6xl text-center mb-5"><i class='bx bx-task'></i></p>
+                        <h3 class="text-xl font-semibold text-center">Agile Project Management (Scrum)</h3>
+                        <p class="text-gray-600 pt-15 text-center hover:text-black">Introduction to Agile principles and the Scrum framework for effective project management.</p>
+                    </div>
+                </a>
+                
+                <a href="https://aws.amazon.com/training/" target="_blank" class="block">
+                    <div class="bg-gray-50 shadow-xl p-6 h-full hover:shadow-2xl btn-3 duration-300">
+                        <p class="text-6xl text-center mb-5"><i class='bx bx-cloud'></i></p>
+                        <h3 class="text-xl font-semibold text-center">AWS Cloud Practitioner Essentials</h3>
+                        <p class="text-gray-600 pt-15 text-center hover:text-black">Foundational course on Cloud Computing and AWS services, designed for beginners.</p>
+                    </div>
+                </a>
+                
+                <a href="https://analytics.google.com/analytics/academy/" target="_blank" class="block">
+                    <div class="bg-gray-50 shadow-xl p-6 h-full hover:shadow-2xl btn-3 duration-300">
+                        <p class="text-6xl text-center mb-5"><i class='bx bx-bar-chart-alt-2'></i></p>
+                        <h3 class="text-xl font-semibold text-center">Google Analytics Certification <br><br></h3>
+                        <p class="text-gray-600 pt-15 text-center hover:text-black">Training on using Google Analytics to track, analyze, and improve website performance.</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+     </section>
+
+     
+    
+     <section class="px-4 md:px-0">
+        <div class="container mx-auto pt-20 md:pt-25 max-w-[1202px]">
+            <div class="flex flex-col md:flex-row items-center md:items-start">
+                <!-- content -->
+                <div class="w-full md:w-1/2 space-y-6 mt-10 md:mt-35 mx-auto md:mx-0 text-center md:text-left">
+                    <h1 class="font-bold text-3xl md:text-5xl">
+                    Smart tools that grow <br>with you
+                    </h1>
+                    <p class="max-w-md mx-auto md:mx-0">
+                    Job Board is the perfect platform to explore career opportunities and connect with top employers. From browsing job listings to applying with ease, Job Board helps you take the next step in your career with confidence and convenience.
+                    </p>
+                </div>
+
+                <!-- img -->
+                <div class="w-full md:w-1/2 flex justify-center items-center mt-6 md:mt-0">
+                    <img class="w-48 md:w-150 h-auto" src="img/bzd-logo.png" alt="">
+                </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- About Us -->
+     <section>
+        <div class="container mx-auto pt-25 max-w-[1202px]">
+            <div class="bg-gradient row justify-center px-4 md:px-[30px] pb-[75px] pt-16">
+                <div class="flex flex-col md:flex-row mx-0 md:mx-10 gap-6 md:gap-10">
+                    <div class="flex flex-col justify-between items-center md:w-full">
+                        <h1 class="font-bold text-5xl text-white mb-10 text-center">Have passion ready to go <br>with us</h1>
+                        <p class="max-w-sm text-white text-center md:text-center">Job Board helps you stay on top of your job search. Track opportunities, stay organized, and focus on landing your dream role.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section> 
+<footer class="footer bg-gray-50 mt-25 px-4 md:px-0">
+        <div class="container mx-auto pt-10 md:pt-25 max-w-[1202px] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+            <!-- col1 -->
+            <div>
+                <div class="flex items-center space-x-2">
+                    <img src="/img/logo.png" alt="" class="h-12 w-12">
+                    <a href="#" class="text-xl font-bold">Job Board</a>
+                 </div>
+                <p class="mt-6 text-sm">Job Board is the perfect platform to explore career opportunities and connect with top employers. From browsing job listings to applying with ease, Job Board helps you take the next step in your career with confidence and convenience.</p>
+            </div>
+
+            <div class="px-5 md:px-15">
+                <p class="text-md font-bold">Socials</p>
+                <ul class="mt-6 grid grid-cols-4 gap-2">
+                    <li class="inline-block icon"><a href=""><i class="bx bxl-twitter text-xl"></i></a></li>
+                    <li class="inline-block icon"><a href=""><i class="bx bxl-youtube text-xl"></i></a></li>
+                    <li class="inline-block icon"><a href=""><i class="bx bxl-linkedin text-xl"></i></a></li>                    
+                    <li class="inline-block icon"><a href=""><i class="bx bxl-github text-xl"></i></a></li>
+                    <li class="inline-block icon"><a href=""><i class="bx bxl-facebook text-xl"></i></a></li>
+                    <li class="inline-block icon"><a href=""><i class='bxr  bx-globe-alt'  ></i> </a></li>
+                    <li class="inline-block icon"><a href=""><i class="bx bxs-envelope text-xl"></i></a></li>
+                    <li class="inline-block icon"><a href=""><i class='bx bxs-phone'  ></i></a></li>
+                </ul>
+            </div>
+
+            <div class="px-5 md:px-15">
+                <p class="text-md font-bold">Links</p>
+                <ul class="mt-6">
+                    <li><a href="index.html#home" class="inline-block pb-3">Home</a></li>
+                    <li><a href="#training" class="inline-block pb-3">Training</a></li>
+                    <li><a href="contact_form.html" target="_blank" class="inline-block pb-3">Contact</a></li>
+                </ul>
+            </div>
+
+            <div id="contact" class="px-5">
+                <div class=" flex flex-col items-start justify-center">
+                    <p class="text-md font-bold mb-6">Contact</p>
+
+                    <p class="pb-3 flex items-center gap-2">
+                        <i class='bxr  bxs-home-alt-2'></i> Bangkok University
+                    </p>
+
+                    <p class="pb-3 flex items-center gap-2"><i class='bxr  bxs-user'  ></i> Paraphol Puangpee</p>
+                    <a class=" flex items-center gap-2  " href="https://mail.google.com/mail" target="_blank">
+                        <i class='bxr  bxs-envelope'></i>
+                        paraphol.puan@bumail.net
+                    </a>
+    
+                    <p class="pb-3 pt-3 flex items-center gap-2"><i class='bxr  bxs-user'  ></i> Danupol Wang</p>
+                    <a class=" flex items-center gap-2" href="https://mail.google.com/mail" target="_blank"><i class='bxr  bxs-envelope'></i>
+                        danupol.wang@bumail.net
+                    </a>
+                </div>
+            </div>
+
+            
+        </div>
+            <div class="border-t-1 text-gray-200 mt-8"></div>
+            <div class="flex items-center justify-center m-7">
+                <p class="text-sm text-gray-500">Copyright © 2025</p>
+            </div>
+     </footer>
+     
+
+    <!-- Pop up -->
+    <div id="jobModal" class="fixed inset-0 bg-black/90 hidden flex items-center justify-center z-[1000]">
+    <div class="bg-white rounded-xl max-w-7xl max-h-[800px] w-full p-8 relative ">
+        <button id="closeModal" class="absolute top-0 right-4 text-black text-3xl cursor-pointer">&times;</button>
+
+        <div class="overflow-y-auto max-h-[70vh] pr-2">
+            <h2 id="modalTitle" class="text-2xl font-bold mb-4"></h2>
+            <p id="modalLocation" class="mb-4"></p>
+            <h2 id="modalPosition" class="text-2xl font-bold mb-4"></h2>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+    </div>
+
+     
+     <script src="js/script.js"></script>
+</body>
+</html>

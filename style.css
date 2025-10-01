@@ -1,0 +1,99 @@
+
+.btn-grad {
+    background-image: linear-gradient(to right, #314755 0%, #607D8B  51%, #314755  100%);
+    cursor: pointer;
+}
+.btn-grad {
+    font-weight: 500;
+    padding: 15px 45px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;            
+    box-shadow: 0 0 20px #eee;
+    border-radius: 10px;
+    display: block;
+}
+
+.btn-grad:hover {
+    background-position: right center;
+    color: #fff;
+    text-decoration: none;
+}
+         
+
+.btn-grad2 {
+    background-image: linear-gradient(to right, #000000 0%, #434343  51%, #000000  100%);
+}
+.btn-grad2 {
+    padding: 15px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;            
+    box-shadow: 0 0 20px #eee;
+    border-radius: 50px;
+    display: block;
+    cursor: pointer;
+}
+
+.btn-grad2:hover {
+    background-position: right center;
+    color: #fff;
+    text-decoration: none;
+}
+
+
+
+/* .btn-2{
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    padding: 0.5rem 1.5rem;
+    border: 1px solid #cecece;
+    transition: background-color 0.3s;
+    font-weight: 600;
+}
+
+.btn-2:hover {
+    background-color: #cecece;
+    color: black;
+} */
+
+.bg-gradient {
+    background-image: linear-gradient(184.78deg, #607d8b 7.64%, #fff 140%);
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;       /* w-10 */
+    height: 40px;      /* h-10 */
+    color: black;      /* text-black */
+    background-color: transparent; /* bg-transparent */
+    border-radius: 9999px; /* rounded-full */
+    transition: all 0.3s;  /* transition-all duration-300 */
+    text-decoration: none;
+}
+
+.icon:hover {
+    background-color: #607d8b;
+    color: white;             
+}
+
+.btn-3:hover{
+    color: #607d8b;
+}
+
+
+.color{
+    background: #607d8b;
+    cursor: pointer;
+}
+
+.color:hover{
+    background: #7497a8;
+}
+

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/logo.png" type="image/png">
+    <title>Job Board</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <head>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="scroll-pt-24 md:scroll-pt-20">
+  
+    <!-- Navbar -->
+    <nav id="navbar" class="text-black fixed w-full p-3 z-999 bg-white">
+        <div class="container mx-auto flex justify-between items-center px-4 sm:px-6 p-4 pt-5 max-w-[1202px]">
+            <!-- Logo -->
+             <div class="flex items-center space-x-2">
+                <img src="/img/logo.png" alt="" class="h-9 w-9 sm:h-12 sm:w-12">
+                <a href="#" class="text-lg sm:text-xl font-bold">Job Board</a>
+             </div>
+             
+
+             <!-- Menu -->
+              <div class="flex flex-wrap gap-3 md:gap-6 text-sm md:text-base">
+                <a href="index.html" class="border-b-2 border-transparent hover:border-black transition-all duration-500">Home</a>
+                <a href="index.html#training" class="border-b-2 border-transparent hover:border-black transition-all duration-500">Training</a>
+                <a href="contact_form.html" class="border-b-2 border-transparent hover:border-black transition-all duration-500">Contact</a>
+              </div>
+        </div>
+    </nav>
+
+    <section>
+        <div class="container mx-auto px-4 sm:px-6 pt-28 md:pt-40 max-w-[1202px]">
+            <div class="flex items-center justify-center">
+                <h1 class="text-3xl sm:text-5xl font-bold">Contact</h1>
+            </div>
+
+            <form name="registration" onsubmit="return formValidation();" class="bg-gray-100 shadow-xl p-4 sm:p-6 h-full mt-10 md:mt-20 mb-12 md:mb-20 shadow-4xl rounded-4xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="username" class="block mb-1 font-semibold">Username</label>
+                        <input type="text" id="username" name="username" placeholder="Your username.." class="w-full p-3 border rounded-md">
+                    </div>
+                    <div>
+                        <label for="username" class="block mb-1 font-semibold">Password</label>
+                        <input type="password" id="pass" name="pass" placeholder="Your password" class="w-full p-3 border rounded-md">
+                    </div>
+                    <div>
+                        <label for="fname" class="block mb-1 font-semibold">First Name</label>
+                        <input type="text" id="fname" name="firstname" placeholder="First Name" class="w-full p-3 border rounded-md">
+                    </div>
+                    <div>
+                        <label for="lname" class="block mb-1 font-semibold">Last Name</label>
+                        <input type="text" id="lname" name="lastname" placeholder="Last Name" class="w-full p-3 border rounded-md">
+                    </div>
+                    <div class="md:col-span-2">
+                        <label for="email" class="block mb-1 font-semibold">Email</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com" class="w-full p-3 border rounded-md">
+                    </div>
+
+
+
+                </div>
+
+
+
+                <div class="mt-5">
+                    <label for="subject" class="block mb-1 font-semibold">Subject</label>
+                    <textarea id="subject" name="subject" rows="5" placeholder="Write something.." class="w-full p-3 border rounded-md"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-3 mt-5 rounded-xl color text-white font-semibold transition text-base sm:text-lg">Submit</button>
+
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer bg-gray-50 mt-25 px-4 md:px-0">
+        <div class="container mx-auto pt-10 md:pt-25 max-w-[1202px] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+            <!-- col1 -->
+            <div>
+                <div class="flex items-center space-x-2">
+                    <img src="/img/logo.png" alt="" class="h-12 w-12">
+                    <a href="#" class="text-xl font-bold">Job Board</a>
+                 </div>
+                <p class="mt-6 text-sm">Job Board is the perfect platform to explore career opportunities and connect with top employers. From browsing job listings to applying with ease, Job Board helps you take the next step in your career with confidence and convenience.</p>
+            </div>
+
+            <div class="px-5 md:px-15">
+                <p class="text-md font-bold">Socials</p>
+                <ul class="mt-6 grid grid-cols-4 gap-2">
+                    <li class="inline-block icon"><a href=""><i class="bx bxl-twitter text-xl"></i></a></li>
+                    <li class="inline-block icon"><a href=""><i class="bx bxl-youtube text-xl"></i></a></li>
+                    <li class="inline-block icon"><a href=""><i class="bx bxl-linkedin text-xl"></i></a></li>                    
+                    <li class="inline-block icon"><a href=""><i class="bx bxl-github text-xl"></i></a></li>
+                    <li class="inline-block icon"><a href=""><i class="bx bxl-facebook text-xl"></i></a></li>
+                    <li class="inline-block icon"><a href=""><i class='bxr  bx-globe-alt'  ></i> </a></li>
+                    <li class="inline-block icon"><a href=""><i class="bx bxs-envelope text-xl"></i></a></li>
+                    <li class="inline-block icon"><a href=""><i class='bx bxs-phone'  ></i></a></li>
+                </ul>
+            </div>
+
+            <div class="px-5 md:px-15">
+                <p class="text-md font-bold">Links</p>
+                <ul class="mt-6">
+                    <li><a href="index.html#home" class="inline-block pb-3">Home</a></li>
+                    <li><a href="#training" class="inline-block pb-3">Training</a></li>
+                    <li><a href="contact_form.html" target="_blank" class="inline-block pb-3">Contact</a></li>
+                </ul>
+            </div>
+
+            <div id="contact" class="px-5">
+                <div class=" flex flex-col items-start justify-center">
+                    <p class="text-md font-bold mb-6">Contact</p>
+
+                    <p class="pb-3 flex items-center gap-2">
+                        <i class='bxr  bxs-home-alt-2'></i> Bangkok University
+                    </p>
+
+                    <p class="pb-3 flex items-center gap-2"><i class='bxr  bxs-user'  ></i> Paraphol Puangpee</p>
+                    <a class=" flex items-center gap-2  " href="https://mail.google.com/mail" target="_blank">
+                        <i class='bxr  bxs-envelope'></i>
+                        paraphol.puan@bumail.net
+                    </a>
+    
+                    <p class="pb-3 pt-3 flex items-center gap-2"><i class='bxr  bxs-user'  ></i> Danupol Wang</p>
+                    <a class=" flex items-center gap-2" href="https://mail.google.com/mail" target="_blank"><i class='bxr  bxs-envelope'></i>
+                        danupol.wang@bumail.net
+                    </a>
+                </div>
+            </div>
+
+            
+        </div>
+            <div class="border-t-1 text-gray-200 mt-8"></div>
+            <div class="flex items-center justify-center m-7">
+                <p class="text-sm text-gray-500">Copyright © 2025</p>
+            </div>
+     </footer>
+
+
+     <script src="js/contact_form.js"></script>
+</body>
+</html>
